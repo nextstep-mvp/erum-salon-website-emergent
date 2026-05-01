@@ -1,0 +1,108 @@
+{
+  "theme": "Light",
+  "archetype": "5 (Jewel & Luxury - adapted to Light Gold/Cream)",
+  "color_palette": {
+    "background_primary": "#FAF6F0",
+    "background_secondary": "#FFFFFF",
+    "primary_accent": "#C9A96E",
+    "text_primary": "#1A1410",
+    "text_secondary": "#4A4036",
+    "gold_gradient": "linear-gradient(135deg, #C9A96E 0%, #E3CFA4 50%, #B49157 100%)"
+  },
+  "typography": {
+    "font_families": {
+      "headings": "'Cormorant Garamond', serif",
+      "body": "'Jost', sans-serif"
+    },
+    "scale": {
+      "h1": "clamp(3rem, 8vw, 6rem)",
+      "h2": "clamp(2rem, 5vw, 4rem)",
+      "h3": "clamp(1.5rem, 3vw, 2.5rem)",
+      "body": "1rem",
+      "small": "0.875rem"
+    },
+    "rules": {
+      "headings": "Tight tracking, leading-none, often italicized accents",
+      "body": "Loose tracking (letter-spacing: 0.05em), leading-relaxed",
+      "overlines": "Uppercase, tracking-[0.2em], small size"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous padding (e.g. py-20, py-32 equivalent). Sections must breathe.",
+    "container_max_width": "1280px",
+    "grid_system": "CSS Grid for Services, Flexbox for Nav/Footer",
+    "border_radius": "0px for a sharp, editorial Vogue aesthetic"
+  },
+  "visual_enhancers": {
+    "borders": "1px solid rgba(201, 169, 110, 0.3) for cards and dividers",
+    "shadows": "Ambient subtle shadows: 0 10px 40px rgba(26, 20, 16, 0.05)",
+    "custom_cursor": "A custom circular cursor in JS following the mouse, border: 1px solid #C9A96E, background: rgba(201,169,110,0.1), transition on hover.",
+    "particles": "Absolute positioned small div dots with CSS keyframe float animations in the Hero section."
+  },
+  "components": {
+    "navbar": {
+      "behavior": "Sticky top, backdrop-filter blur if possible, or solid #FAF6F0 with 0.95 opacity.",
+      "layout": "Flex space-between, center aligned links, WhatsApp CTA button on right",
+      "cta": "Link to wa.me with FontAwesome WhatsApp icon"
+    },
+    "hero": {
+      "layout": "Relative container, Min-height 100vh. Center aligned or split layout. Overlay image.",
+      "animations": "Staggered text reveal (clip-path or translateY with opacity via CSS keyframes).",
+      "particles": "Floating gold dust effect via JS or CSS."
+    },
+    "about": {
+      "layout": "Grid 1x2 (Text | Image)",
+      "features": "Intersection Observer to trigger 'CountUp' JS animation on 4 stat numbers."
+    },
+    "services": {
+      "layout": "Grid of cards",
+      "card_style": "Image top, text bottom, sharp corners, hover zoom on image, gold accent border on hover."
+    },
+    "pricing": {
+      "layout": "Tabbed interface",
+      "behavior": "JS to toggle active tab and display corresponding pricing list. List items connected by dotted lines to price."
+    },
+    "reviews": {
+      "layout": "Auto-sliding carousel",
+      "behavior": "CSS flex container with animation scrolling horizontally, or simple JS setInterval sliding."
+    }
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1588192069224-b7c4ee7ed5af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiZWF1dHklMjBzcGElMjBnb2xkJTIwbW9kZWx8ZW58MHx8fHwxNzc3NjIyNTE5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Editorial beauty shot of a woman with gold face paint, highly luxurious."
+    },
+    "about_image": {
+      "url": "https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yJTIwZ29sZHxlbnwwfHx8fDE3Nzc2MjI0OTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Luxurious moody salon interior."
+    },
+    "service_bridal": {
+      "url": "https://images.pexels.com/photos/30795554/pexels-photo-30795554.jpeg",
+      "description": "Stunning Indian bride in traditional attire."
+    },
+    "service_hair": {
+      "url": "https://images.pexels.com/photos/696285/pexels-photo-696285.jpeg",
+      "description": "Woman receiving hairstyling in salon."
+    },
+    "service_skin": {
+      "url": "https://images.pexels.com/photos/37229288/pexels-photo-37229288.jpeg",
+      "description": "Relaxing facial massage."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Create a SINGLE `index.html` file.",
+    "Embed ALL CSS in a `<style>` tag in the `<head>` and ALL JavaScript in a `<script>` tag at the end of the `<body>`.",
+    "Do NOT use React, Vue, or any external JS framework. Pure HTML/CSS/JS only.",
+    "Load fonts from Google Fonts: 'Cormorant Garamond' and 'Jost'.",
+    "Load icons from Font Awesome CDN.",
+    "Implement a custom cursor using a floating div and JS `mousemove` event.",
+    "Implement the 'CountUp' functionality in pure JS within the About section using `IntersectionObserver`.",
+    "Implement the Tabs in the Pricing section using plain JS to toggle `.active` classes on tab buttons and content panes.",
+    "Ensure all interactive elements have a `data-testid` attribute (e.g., `data-testid=\"nav-whatsapp-link\"`, `data-testid=\"pricing-tab-hair\"`).",
+    "Apply `scroll-behavior: smooth` on the `html` element.",
+    "Use the exact color hex codes provided in this JSON.",
+    "Since user said 'Use exactly the content/pricing provided', if they supplied it in the prompt history, use that text. Otherwise, use standard high-end salon placeholders but leave them easily editable.",
+    "For the hero background, use the `hero_background` image with a dark or gold-tinted overlay to ensure text readability.",
+    "Ensure fully responsive design using CSS media queries or modern CSS Clamp/Grid."
+  ]
+}
